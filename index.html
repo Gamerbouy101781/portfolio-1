@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhlamulo Baloyi - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="container">
+        <header class="hero">
+            <div class="hero-image-container">
+                <img src="profile.png" alt="Nhlamulo Baloyi" class="hero-image">
+            </div>
+            <h1 class="hero-headline">Hi, I’m Nhlamulo Baloyi</h1>
+            <p class="hero-tagline">A driven professional crafting tomorrow's digital solutions today.</p>
+        </header>
+
+        <main>
+            <section id="about" class="content-section">
+                <h2>About Me</h2>
+                <div class="card">
+                    <p>
+                        I am a passionate and results-oriented individual with a keen interest in technology and its potential to solve real-world problems. My journey is fueled by a constant desire to learn, adapt, and grow. I thrive in collaborative environments where I can contribute my skills and learn from others, believing that the best solutions are born from diverse perspectives and teamwork.
+                    </p>
+                </div>
+            </section>
+
+            <section id="education" class="content-section">
+                <h2>Education & Certifications</h2>
+                <div class="grid-container">
+                    <div class="card grid-item">
+                        <img src="education-icon.png" alt="Education Icon" class="card-icon">
+                        <h3>National Senior Certificate</h3>
+                        <p>Protea Glen Secondary 2, <br> 2020 - 2024</p>
+                    </div>
+                    <div class="card grid-item">
+                        <img src="certification-icon.png" alt="Certification Icon" class="card-icon">
+                        <h3>Digital Awareness</h3>
+                        <p>Cisco, 2025</p>
+                    </div>
+                     <div class="card grid-item">
+                        <img src="certification-icon.png" alt="Certification Icon" class="card-icon">
+                        <h3>Certified Microsoft End-User</h3>
+                        <p>Lordwick ICT Center, 2025</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="content-section">
+                <h2>Skills</h2>
+                <div class="grid-container skills-grid">
+                    <div class="card skill-card">
+                        <img src="computer-literacy-icon.png" alt="Computer Literacy Icon" class="card-icon">
+                        <h3>Computer Literacy</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-skill-level="100"></div>
+                        </div>
+                    </div>
+                    <div class="card skill-card">
+                        <img src="communication-icon.png" alt="Communication Icon" class="card-icon">
+                        <h3>Communication</h3>
+                         <div class="progress-bar-container">
+                            <div class="progress-bar" data-skill-level="95"></div>
+                        </div>
+                    </div>
+                    <div class="card skill-card">
+                        <img src="customer-service-icon.png" alt="Customer Service Icon" class="card-icon">
+                        <h3>Customer Service</h3>
+                         <div class="progress-bar-container">
+                            <div class="progress-bar" data-skill-level="85"></div>
+                        </div>
+                    </div>
+                    <div class="card skill-card">
+                        <img src="teamwork-icon.png" alt="Teamwork Icon" class="card-icon">
+                        <h3>Teamwork</h3>
+                         <div class="progress-bar-container">
+                            <div class="progress-bar" data-skill-level="98"></div>
+                        </div>
+                    </div>
+                    <div class="card skill-card">
+                        <img src="flexibility-icon.png" alt="Flexibility Icon" class="card-icon">
+                        <h3>Flexibility</h3>
+                         <div class="progress-bar-container">
+                            <div class="progress-bar" data-skill-level="92"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="journey" class="content-section">
+                <h2>My Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><img src="education-icon.png" alt="Education"></div>
+                        <div class="timeline-content card">
+                            <h4>High School Graduate</h4>
+                            <p>Completed matric with determination and developed a strong interest in problem-solving and technology.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><img src="certification-icon.png" alt="Certification"></div>
+                        <div class="timeline-content card">
+                            <h4>Building My Foundation</h4>
+                            <p>Earned certifications including Digital Awareness (Cisco), Microsoft End-User (Lordwick Center), and Full-Stack Development (IT Varsity). These achievements reflect my commitment to continuous learning and building practical, in-demand skills.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><img src="goal-icon.png" alt="Goal"></div>
+                        <div class="timeline-content card">
+                            <h4>Future Goals</h4>
+                            <p>Planning to pursue a 3-year Diploma in IT to strengthen my knowledge in software development, cybersecurity, and full-stack development, with the aim of growing into a professional developer and pentester.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="content-section">
+                <h2>Contact Me</h2>
+                <div class="card">
+                    <form class="contact-form">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+        
+                <footer>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/nhlamulo-baloyi-344236350" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Gamerbouy101781" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://wa.me/27630960220" aria-label="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+            <p>&copy; 2025 Nhlamulo Baloyi. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
